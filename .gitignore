@@ -1,0 +1,17 @@
+# 비밀값, 계정 정보 (실습 중 생기는 파일)
+**/ids.env
+**/lt.json
+**/results/
+gc-values.txt
+*.pem
+.env
+
+# 외부 측정 도구 (라이선스 없음)
+zero-downtime-lab/
+
+# IDE, 빌드 결과물
+**/.idea/
+**/build/
+**/.gradle/
+*.iml
+out/

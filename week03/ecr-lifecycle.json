@@ -1,0 +1,8 @@
+{"rules": [
+  {"rulePriority": 1, "description": "untagged 7 days",
+   "selection": {"tagStatus": "untagged", "countType": "sinceImagePushed", "countUnit": "days", "countNumber": 7},
+   "action": {"type": "expire"}},
+  {"rulePriority": 2, "description": "keep last 10",
+   "selection": {"tagStatus": "any", "countType": "imageCountMoreThan", "countNumber": 10},
+   "action": {"type": "expire"}}
+]}
